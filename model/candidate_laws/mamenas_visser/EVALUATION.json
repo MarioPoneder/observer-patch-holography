@@ -2732,9 +2732,38 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L110"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "demonstrated_measurement": {
+      "label": "Same-pair charge cancellation and conserved neutral observer-time energy export",
+      "source": "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/README.md",
+      "kind": "mixed"
+     },
+     "note": "The native retained AB comparison removes measured opposite unit finite Coulomb-source defects. On the same completed source histories, neutral positive generator-energy reaches the same port in an identical exterior cell, with probability 0.003086384432 on all original starts. Registered native fractional service, independent material hands and full-M3 process records discharge the finite Stone generator premise; the unknown-register wire intertwines that exact flow and restores source/helper stocks. The independently fixed sharp SWAP/Lueders primitive and prior OW-30 wire provide the recorded construction ancestry. This closes the literal finite primary annihilation-to-neutral-energy-export chain; identified photons and positronium multiplicities are follow-on. Local scientific closure does not constitute upstream award, source-pin eligibility or full-row G6 filing clearance. This separate publication requests OW-08 only; the other 30 source records retain their frozen assessments.",
+     "evidence": [
+      "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/__main__.py",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/particle_hole/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/ClockContext.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/ObserverTime.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/REVIEW.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/observer_time/REVIEW.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/MatchedWire.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/REVIEW.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/matched_clock_wire/REVIEW.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/REVIEW.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/recipient_chronometry/REVIEW.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/acceptance_controls/README.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/acceptance_controls/results.json",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/acceptance_controls/PrimaryControl.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/acceptance_controls/REVIEW.md",
+      "model/candidate_laws/mamenas_visser/openwave/row_08/acceptance_controls/REVIEW.json"
+     ]
     },
     {
      "id": "OW-09",
